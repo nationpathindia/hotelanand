@@ -1,0 +1,1437 @@
+# HOTEL ANANDA PASHUPATI, NEPAL
+# COMPLETE REAL-WORLD HOTEL DIGITAL ECOSYSTEM
+## FINAL CONSOLIDATED MASTER REBUILD & COMPLETION PROMPT
+### WEBSITE + REAL HOTEL PHOTOGRAPHY + CMS + BOOKING ENGINE + COMPLETE HMS/PMS + MOBILE + API + INTEGRATIONS
+
+IMPORTANT: The existing implementation is currently incomplete and contains incorrect/demo imagery, insufficient room presentation, incomplete hotel information and partially implemented HMS/PMS functionality.
+
+Do not consider the previous implementation complete merely because pages, dashboards, API endpoints or sample workflows exist.
+
+Your task is to inspect the actual existing codebase, preserve useful working functionality, correct inaccurate content and imagery, and complete the entire platform to a genuine professional production standard.
+
+This is a substantial completion and correction project, not a cosmetic redesign.
+
+Do not unnecessarily delete working functionality or rebuild everything from scratch. First inspect the current project, identify gaps, prepare a detailed implementation plan, and then execute the work module by module.
+
+==================================================
+PART 1 — OFFICIAL HOTEL IDENTITY AND VERIFIED CONTENT
+==================================================
+
+Hotel name: Hotel Ananda Pashupati
+Location: Tilganga-08, Pashupatinath Area, Kathmandu, Nepal
+
+Official website:
+https://hotelanand.com/
+
+Use the attached official hotel logo.
+
+Brand colors:
+- Ananda Green: #38A333
+- Pashupati Blue: #1B6BB0
+
+Use the real brand identity consistently across:
+- Website
+- Booking interface
+- CMS
+- HMS/PMS
+- Guest portal
+- PWA
+- Staff portal
+- Emails and notifications
+- Reports and invoices
+
+The design should feel like a professionally developed international hospitality brand.
+
+Do not use a generic AI hotel template.
+
+Do not change the hotel's identity, name, logo or brand colors without authorization.
+
+Use verified property information from the official website, original hotel assets and information supplied by the hotel owner.
+
+Important: Older published rates, facilities, opening hours, policies and promotional information must be treated as requiring confirmation before being published as current.
+
+Never invent:
+- Room details
+- Room sizes
+- Bed configurations
+- Room capacities
+- Prices
+- Amenities
+- Hotel facilities
+- Restaurant details
+- Spa services
+- Reviews
+- Awards
+- Certifications
+- Statistics
+- Contact information
+- Policies
+
+Where information is missing, create editable CMS fields and mark them as NEEDS HOTEL CONFIRMATION.
+
+==================================================
+PART 2 — CRITICAL REAL PHOTOGRAPHY REQUIREMENT
+==================================================
+
+The current website contains incorrect/demo images. This must be corrected throughout the complete platform.
+
+REAL HOTEL PHOTOGRAPHY IS A MANDATORY REQUIREMENT.
+
+Do not use:
+- Random hotel stock photographs
+- Images of other hotels
+- AI-generated room photographs presented as real hotel rooms
+- Generic luxury bedroom photographs
+- Unrelated restaurant photographs
+- Incorrect bathroom photographs
+- Random spa photographs
+- Generic building photographs
+- Repeated demo images across different room categories
+
+Use actual Hotel Ananda Pashupati photographs.
+
+First inspect:
+1. Existing project assets.
+2. Uploaded files.
+3. Official website image galleries.
+4. Official accommodation pages.
+5. Official restaurant and facility pages.
+6. Any original hotel photographs supplied by the owner.
+
+Create a complete asset inventory.
+
+For every image record, maintain:
+- Asset ID
+- Original filename
+- Image URL or storage path
+- Category
+- Room or facility association
+- Caption
+- Alt text
+- Source
+- Verification status
+- Approval status
+
+Create separate image categories:
+
+A. Hotel exterior
+B. Main entrance
+C. Reception and lobby
+D. Pashupati Suite
+E. Kutumba Family Room
+F. Namah AC Deluxe
+G. ॐ OM Non-AC Room
+H. Ashram Dormitory
+I. Bathrooms
+J. Restaurant and dining
+K. Food photography
+L. Spa
+M. Yoga
+N. Banquet
+O. Boardroom
+P. Meeting facilities
+Q. Rooftop and views
+R. Corridors and common areas
+S. Spiritual and local experiences
+T. Other hotel facilities
+
+Every room category must have its own correct gallery.
+
+A Pashupati Suite image must never appear as a Namah Deluxe room image unless the hotel explicitly confirms it.
+
+Do not reuse one photograph as if it represents multiple different facilities.
+
+### Image verification workflow
+
+For every photograph:
+- Identify its actual subject.
+- Match it to the correct hotel room or facility.
+- Confirm that it is genuinely associated with Hotel Ananda Pashupati.
+- Check image quality.
+- Optimize without damaging visual quality.
+- Preserve the original image.
+- Create optimized responsive versions.
+- Store it in the appropriate CMS media category.
+
+If the official website cannot be accessed or its images cannot be retrieved:
+- Do not silently substitute stock images.
+- Create a missing-asset report.
+- Create a CMS upload workflow.
+- Ask the owner for the missing original photographs.
+- Use clearly labeled internal placeholders only during development.
+- Never publish placeholders as actual hotel photographs.
+
+The final public website must not contain any unverified demo photographs.
+
+==================================================
+PART 3 — PROFESSIONAL WEBSITE DESIGN AND CONTENT
+==================================================
+
+Build a detailed, visually rich, premium hospitality website.
+
+The website should communicate the real identity and experience of Hotel Ananda Pashupati.
+
+The design must be:
+- Premium
+- Elegant
+- Image-led
+- Modern
+- Responsive
+- Mobile-first
+- Fast
+- Accessible
+- Conversion-focused
+
+Use real photography in large visual sections, properly designed galleries, editorial layouts and room cards.
+
+Avoid:
+- Empty sections
+- Repeated generic cards
+- Excessive gradients
+- Random illustrations
+- Fake testimonials
+- Fake booking counters
+- Fake availability
+- Unverified promotional claims
+
+### Required public pages
+
+1. Home
+2. About Hotel
+3. Accommodation
+4. Individual Room Details
+5. Restaurant — Parikar
+6. Dining and Food
+7. Spa — Parikar Spa
+8. Yoga
+9. Facilities
+10. Hotel Services
+11. Gallery
+12. Special Offers
+13. Banquet
+14. Boardroom
+15. Meetings
+16. Group Accommodation
+17. Spiritual Guide
+18. Pashupatinath Experiences
+19. Local Attractions
+20. Location and Directions
+21. Guest Reviews
+22. FAQ
+23. Contact
+24. Booking
+25. Booking Confirmation
+26. Privacy Policy
+27. Terms and Conditions
+28. Cancellation Policy
+
+Every page must contain meaningful, hotel-specific content and real relevant images.
+
+### Homepage structure
+
+Build a premium homepage with:
+
+- Top contact strip
+- Main navigation
+- Hotel logo
+- Language switcher
+- Booking CTA
+- Hero image/video using verified hotel photography
+- Hotel introduction
+- Accommodation highlights
+- Featured room categories
+- Parikar vegetarian restaurant
+- Spa and yoga
+- Hotel facilities
+- Spiritual and cultural experiences
+- Banquet and boardroom
+- Offers
+- Gallery
+- Verified guest testimonials
+- Location and map
+- Contact and WhatsApp
+- Newsletter if configured
+- Complete footer
+
+Make the booking CTA prominent and accessible on mobile.
+
+==================================================
+PART 4 — DETAILED ROOM PRESENTATION
+==================================================
+
+Create an individual, detailed room page for every actual accommodation category.
+
+Known room categories to include, subject to verification against the hotel's current inventory:
+
+1. Pashupati Suite
+2. Kutumba Family Room
+3. Namah AC Deluxe
+4. ॐ OM Non-AC Room
+5. Ashram Dormitory Beds
+
+Each room must have a dedicated page with:
+
+### Visual presentation
+- Large featured photograph
+- Room image gallery
+- Thumbnail navigation
+- Full-screen image viewer
+- Responsive image layout
+- Correct room-specific photographs
+- Optional video or virtual tour if actual assets exist
+
+### Room information
+- Room name
+- Detailed description
+- Room category
+- Room size if verified
+- Bed type if verified
+- Maximum occupancy if verified
+- Adults and children policy
+- Number of beds
+- Room amenities
+- Bathroom facilities
+- Air conditioning status
+- Wi-Fi
+- Entertainment facilities
+- Seating area
+- Other verified features
+- Accessibility information if verified
+
+### Booking information
+- Available rates
+- Rate plans
+- Occupancy rules
+- Seasonal pricing
+- Weekend pricing
+- Taxes
+- Extra person charges
+- Cancellation policy
+- Check-in/check-out policy
+- Availability calendar
+- Book this room CTA
+
+All information must be editable from the CMS.
+
+Do not display invented specifications.
+
+### Room comparison
+
+Create a room comparison interface showing:
+- Room category
+- Actual image
+- Capacity
+- Bed arrangement
+- Key facilities
+- AC/non-AC
+- Rate information
+- Availability
+- Booking CTA
+
+Only display verified values.
+
+==================================================
+PART 5 — VISUAL ROOM BOOKING EXPERIENCE
+==================================================
+
+This is one of the most important requirements.
+
+A guest must be able to SEE the actual room before selecting and booking it.
+
+The booking process must not be a plain form containing only room names and prices.
+
+### Booking journey
+
+Step 1: Search
+
+- Check-in date
+- Check-out date
+- Adults
+- Children
+- Number of rooms
+- Special requirements
+
+Step 2: Availability
+
+Show actual available room categories for the selected dates.
+
+Each room result must contain:
+- Correct room photograph
+- Room name
+- Description
+- Capacity
+- Bed configuration
+- Amenities
+- Room highlights
+- Available rate plans
+- Price breakdown
+- Taxes
+- Cancellation information
+- Availability status
+
+Step 3: Room selection
+
+Allow the guest to:
+- Open room gallery
+- View room photographs
+- Compare room categories
+- Read full room details
+- Select rate plan
+- Select number of rooms
+- Choose occupancy
+
+Step 4: Guest details
+
+- Name
+- Email
+- Phone
+- Country
+- Guest details
+- Special requests
+
+Step 5: Pricing confirmation
+
+Display:
+- Number of nights
+- Room rate
+- Number of rooms
+- Extra charges
+- Taxes
+- Discounts
+- Total price
+- Payment terms
+- Cancellation policy
+
+Step 6: Booking submission
+
+- Revalidate availability on server
+- Prevent duplicate submission
+- Apply idempotency
+- Create reservation
+- Generate booking reference
+- Return confirmation
+- Send notifications if configured
+
+Step 7: Confirmation
+
+Show:
+- Booking reference
+- Guest information
+- Room name
+- Selected room photograph
+- Dates
+- Occupancy
+- Price
+- Payment status
+- Hotel contact information
+- Cancellation instructions
+
+The room image displayed during booking must be the same verified image associated with that room category.
+
+Do not show unavailable rooms as available.
+
+Do not confirm a booking until the database successfully records it.
+
+==================================================
+PART 6 — MULTILINGUAL CMS
+==================================================
+
+Support:
+- English
+- Nepali
+- Hindi
+
+Implement proper language-aware content management.
+
+Manage:
+- Pages
+- Room descriptions
+- Room amenities
+- Menus
+- Policies
+- Offers
+- Navigation
+- Booking interface
+- SEO metadata
+- Email templates
+- Guest communication
+
+Support language-specific URLs and fallback behavior.
+
+Do not translate only the navigation while leaving major pages in one language.
+
+==================================================
+PART 7 — COMPLETE PROFESSIONAL CMS
+==================================================
+
+Build a genuinely functional CMS.
+
+Content editors and authorized administrators must manage the entire public website without changing code.
+
+CMS modules:
+
+- Dashboard
+- Pages
+- Page builder
+- Navigation
+- Homepage
+- Rooms
+- Room galleries
+- Media library
+- Facilities
+- Services
+- Restaurant
+- Menus
+- Food categories
+- Spa
+- Yoga
+- Offers
+- Banquet
+- Boardroom
+- Events
+- Group accommodation
+- Spiritual guide
+- Gallery
+- Testimonials
+- FAQ
+- Policies
+- Contact details
+- SEO
+- Multilingual content
+- Announcements
+- Booking content
+
+### Media management
+
+Support:
+- Multiple uploads
+- Image preview
+- Image categories
+- Room-specific galleries
+- Captions
+- Alt text
+- Featured image
+- Reordering
+- Replace image
+- Delete image
+- Reuse media
+- Responsive optimization
+
+### Publishing workflow
+
+- Draft
+- Preview
+- Publish
+- Unpublish
+- Schedule
+- Version history
+- Restore previous version
+- Approval workflow where appropriate
+
+### Page builder
+
+Reusable sections:
+- Hero
+- Text
+- Image
+- Video
+- Gallery
+- Image + Text
+- Columns
+- CTA
+- Room Cards
+- Restaurant
+- Facilities
+- Services
+- Testimonials
+- FAQ
+- Map
+- Contact
+
+All CRUD operations must work against the real database.
+
+==================================================
+PART 8 — COMPLETE INTERNAL HOTEL MANAGEMENT SYSTEM
+==================================================
+
+The existing HMS/PMS is incomplete.
+
+Do not provide only a dashboard, visual mockup or a few sample workflows.
+
+Build a complete operational hotel management system.
+
+Every module must have:
+- Real database tables
+- Working CRUD operations
+- Search
+- Filters
+- Sorting
+- Pagination
+- Validation
+- Role permissions
+- Status workflows
+- Activity history
+- Reports
+- Error handling
+
+### 8.1 Hotel Administration
+
+- Property settings
+- Hotel profile
+- Room configuration
+- Check-in/check-out settings
+- Currency
+- Time zone
+- Tax configuration
+- Cancellation policies
+- Booking policies
+- Guest policies
+- Operational settings
+
+### 8.2 Room and Inventory Management
+
+- Room categories
+- Individual room records
+- Room numbers
+- Bed types
+- Occupancy
+- Amenities
+- Room features
+- Room status
+- Room history
+- Room assignment
+- Room blocking
+- Out-of-order rooms
+- Maintenance blocks
+- Inspection status
+
+Room statuses:
+- Available
+- Reserved
+- Occupied
+- Dirty
+- Cleaning
+- Inspected
+- Ready
+- Out of Service
+- Maintenance
+
+Build a visual Room Rack with:
+- Floor/area filters
+- Room category filters
+- Room status colors
+- Occupancy
+- Guest name where permitted
+- Arrival/departure
+- Assignment
+- Quick status changes
+
+### 8.3 Front Desk
+
+Build a professional operational front desk.
+
+Include:
+- Arrivals
+- Departures
+- In-house guests
+- Walk-ins
+- Pending reservations
+- Unassigned rooms
+- Occupancy
+- Available rooms
+- Guest requests
+- Outstanding payments
+
+Actions:
+- Create booking
+- Walk-in booking
+- Guest registration
+- Check-in
+- Check-out
+- Early check-in
+- Late checkout
+- Room assignment
+- Room change
+- Extend stay
+- Shorten stay
+- Add guest
+- Modify guest
+- Cancel booking
+- Mark no-show
+- Record payment
+- Print or generate invoice
+- Add internal notes
+- Add special requests
+
+### 8.4 Reservation Management
+
+Support:
+- Individual
+- Family
+- Multi-room
+- Group
+- Corporate
+- Walk-in
+- Manual
+- Online
+- External API bookings
+
+Statuses:
+- Inquiry
+- Pending
+- Tentative
+- Confirmed
+- Checked-in
+- Checked-out
+- Cancelled
+- No-show
+
+Include:
+- Reservation calendar
+- Reservation list
+- Guest search
+- Booking history
+- Booking modification
+- Cancellation
+- Room assignment
+- Rate adjustments with authorization
+- Payment status
+- Source tracking
+- Audit trail
+
+### 8.5 Housekeeping
+
+Complete housekeeping module:
+
+- Daily room cleaning schedule
+- Dirty rooms
+- Cleaning tasks
+- Staff assignment
+- Cleaning checklist
+- Inspection
+- Room ready confirmation
+- Priority
+- Notes
+- Lost and found
+- Task history
+- Staff performance records where appropriate
+
+Workflow:
+
+Dirty → Cleaning → Inspection → Ready
+
+Room status must synchronize with front desk and inventory.
+
+### 8.6 Maintenance
+
+- Maintenance tickets
+- Room/location
+- Issue category
+- Description
+- Priority
+- Staff assignment
+- Images
+- Status
+- Notes
+- Resolution
+- Verification
+- History
+
+Workflow:
+
+Reported → Assigned → In Progress → Completed → Verified
+
+Out-of-order rooms must be excluded from saleable inventory.
+
+### 8.7 Guest CRM
+
+- Guest profiles
+- Contact information
+- Country
+- Booking history
+- Preferences
+- VIP status
+- Special requests
+- Guest notes
+- Repeat guest identification
+- Communication history
+- Privacy controls
+
+### 8.8 Guest Service Management
+
+- Housekeeping request
+- Towels
+- Water
+- Laundry
+- Room assistance
+- Airport transfer
+- Transportation
+- General assistance
+
+Support assignment, priority, status, completion and history.
+
+### 8.9 Restaurant Management
+
+- Restaurant menu
+- Menu categories
+- Items
+- Prices
+- Availability
+- Food images
+- Dietary information
+- Allergen information
+- Menu timings
+- Orders if restaurant ordering is enabled
+- Room charge posting only if properly implemented
+
+Support Parikar's 100% pure vegetarian positioning and a Satvik no-onion/no-garlic filter, subject to hotel confirmation.
+
+### 8.10 Banquet and Events
+
+- Banquet inquiries
+- Boardroom
+- Meeting bookings
+- Event calendar
+- Group bookings
+- Corporate inquiries
+- Guest count
+- Event requirements
+- Food requirements
+- Quotations
+- Follow-up
+- Conversion to confirmed booking
+
+### 8.11 Finance
+
+- Room charges
+- Extra charges
+- Deposits
+- Advance payments
+- Partial payments
+- Full payments
+- Refunds
+- Payment records
+- Invoices
+- Receipts
+- Outstanding balance
+- Tax breakdown
+- Cash/bank/card/online payment methods
+
+Do not claim accounting-grade functionality unless the actual workflows and accounting records exist.
+
+### 8.12 Reports
+
+- Daily revenue
+- Monthly revenue
+- Room revenue
+- Occupancy
+- ADR
+- RevPAR
+- Arrivals
+- Departures
+- Booking source
+- Cancellation
+- No-show
+- Outstanding payments
+- Room category performance
+- Housekeeping performance
+- Maintenance reports
+
+CSV/PDF exports where implemented.
+
+Reports must use actual database records.
+
+==================================================
+PART 9 — INDEPENDENT API-FIRST BOOKING ENGINE
+==================================================
+
+Retain and complete the existing versioned booking API.
+
+Suggested endpoints:
+
+GET /api/v1/hotel
+GET /api/v1/room-types
+GET /api/v1/availability
+GET /api/v1/rates
+GET /api/v1/inventory
+POST /api/v1/bookings
+GET /api/v1/bookings/{id}
+PATCH /api/v1/bookings/{id}
+POST /api/v1/bookings/{id}/cancel
+POST /api/v1/guests
+POST /api/v1/promotions/validate
+POST /api/v1/payments
+
+Include:
+- Authentication
+- Authorization
+- Validation
+- Rate limiting
+- Logging
+- Idempotency
+- Pagination
+- Error handling
+- OpenAPI documentation
+- Booking references
+- Server-side inventory revalidation
+- Transactional booking creation
+- Double-booking prevention
+- Concurrent booking safeguards
+
+The same engine must serve:
+- Website
+- PWA
+- Future Android/iOS applications
+- External websites
+- Authorized booking partners
+- Third-party integrations
+
+==================================================
+PART 10 — DATABASE CONSISTENCY AND MIGRATION
+==================================================
+
+The existing project reportedly contains SQLite runtime functionality and a Supabase PostgreSQL migration.
+
+Inspect the actual implementation.
+
+Document:
+- Which database powers the live application
+- Which modules use it
+- Whether booking and HMS share the same data source
+- Whether migration files are actually applied
+- Whether records remain consistent
+- Whether production storage is persistent
+
+Do not assume that a Supabase migration file means Supabase is being used at runtime.
+
+Evaluate the selected hosting architecture.
+
+If using serverless or multi-instance infrastructure, verify that database persistence and transaction locking are genuinely safe.
+
+If SQLite is unsuitable for the intended production deployment, migrate the application to a suitable shared PostgreSQL/Supabase architecture.
+
+Do not lose existing bookings, guests, room records or other data during migration.
+
+Create:
+- Database migrations
+- Foreign keys
+- Constraints
+- Unique references
+- Indexes
+- Transaction logic
+- Backup procedures
+- Rollback plan
+- RLS policies
+- Audit logs
+
+==================================================
+PART 11 — THIRD-PARTY PMS/HMS AND CHANNEL INTEGRATIONS
+==================================================
+
+Keep the independent integration architecture.
+
+Future integration targets:
+- External PMS/HMS
+- Booking engines
+- Channel managers
+- OTA platforms
+- Payment providers
+- CRM
+- Accounting
+- Email
+- WhatsApp
+
+Create:
+- Provider adapters
+- Canonical data models
+- External ID mappings
+- Credential management
+- Connection testing
+- Inventory synchronization
+- Rate synchronization
+- Reservation synchronization
+- Webhooks
+- Retry mechanisms
+- Conflict handling
+- Reconciliation
+- Integration logs
+
+Integration status:
+- Not Configured
+- Configured
+- Connected
+- Syncing
+- Error
+- Disabled
+
+Do not show Connected unless an actual connection test succeeds.
+
+Do not fabricate integrations.
+
+Do not expose credentials to the frontend.
+
+Use server-side encryption, webhook signature verification, idempotency, duplicate event prevention and audit logs.
+
+The internal HMS and booking engine must work without any external integration.
+
+==================================================
+PART 12 — RATES AND REVENUE MANAGEMENT
+==================================================
+
+Build a real rate management module.
+
+Support:
+- Base rates
+- Room category rates
+- Rate plans
+- Seasonal pricing
+- Weekend pricing
+- Date-based pricing
+- Occupancy-based pricing
+- Extra person
+- Child pricing
+- Corporate rates
+- Group rates
+- Promotions
+- Minimum stay
+- Maximum stay
+- Refundable rates
+- Non-refundable rates
+- Packages
+- Breakfast-inclusive plans
+
+Provide:
+- Rate calendar
+- Inventory calendar
+- Price history
+- Authorized rate changes
+- Booking price snapshots
+- Future synchronization readiness
+
+Promotional codes such as ANANDA10 and PILGRIM15 must be configurable and validated against actual promotion rules, dates, usage limits and eligibility. Do not assume that old demo codes are currently approved.
+
+==================================================
+PART 13 — MOBILE, PWA AND QR GUEST PORTAL
+==================================================
+
+Complete guest PWA:
+- Room browsing
+- Visual booking
+- Booking confirmation
+- Guest information
+- Hotel services
+- Restaurant menu
+- Offers
+- Guest requests
+- Contact
+- Directions
+- WhatsApp
+
+Complete staff mobile interface:
+- Staff login
+- Arrivals
+- Departures
+- Room status
+- Housekeeping tasks
+- Maintenance
+- Guest requests
+
+QR Guest Hub:
+- Hotel information
+- Wi-Fi instructions
+- Restaurant menu
+- Breakfast information
+- Checkout instructions
+- Housekeeping
+- Laundry
+- Airport transfer
+- Reception
+- Guest assistance
+
+Guest requests must create real HMS records.
+
+Prepare future React Native/Expo compatibility through the same API.
+
+==================================================
+PART 14 — STAFF, SECURITY AND PERMISSIONS
+==================================================
+
+Implement server-enforced RBAC.
+
+Roles:
+- Super Admin
+- Owner
+- Manager
+- Reception
+- Booking Manager
+- Housekeeping
+- Maintenance
+- Restaurant Manager
+- Accountant
+- Content Editor
+- Viewer
+
+Include:
+- Staff management
+- Permissions
+- User status
+- Session management
+- Audit trail
+- Activity history
+- Password reset
+- Secure login
+- Token expiration
+- Token revocation
+
+Verify first-run Super Admin claiming.
+
+A public visitor must not be able to claim the initial admin account after the setup window is closed or after an authorized administrator has been created.
+
+Use secure password hashing and server-side authorization.
+
+Never expose secrets or guest data.
+
+==================================================
+PART 15 — NOTIFICATIONS
+==================================================
+
+Prepare functional notification infrastructure for:
+- Booking confirmation
+- Modification
+- Cancellation
+- Pre-arrival
+- Check-in
+- Checkout
+- Guest requests
+- Staff tasks
+- Housekeeping
+- Maintenance
+
+Support provider adapters for:
+- Email
+- WhatsApp
+- SMS
+- Push notifications
+
+Do not claim a provider is operational until configured and tested.
+
+==================================================
+PART 16 — SEO, PERFORMANCE AND ACCESSIBILITY
+==================================================
+
+Implement:
+- Unique metadata
+- Page titles
+- Descriptions
+- Canonical URLs
+- Sitemap
+- Robots
+- Structured data where appropriate
+- Open Graph
+- Image optimization
+- Responsive image sizes
+- Lazy loading
+- Web performance optimization
+- Accessible forms
+- Keyboard navigation
+- Image alt text
+- Mobile responsiveness
+
+Every room page should have its own SEO metadata and correct room photography.
+
+==================================================
+PART 17 — COMPLETE DESIGN AND FUNCTIONAL QA
+==================================================
+
+Do not approve the project based only on successful compilation.
+
+Test actual workflows.
+
+### Website QA
+- All public pages
+- Real hotel imagery
+- Correct room galleries
+- Mobile layouts
+- Language switching
+- Navigation
+- Contact forms
+- SEO
+- No broken images
+- No demo content
+
+### Booking QA
+- Availability
+- Visual room selection
+- Correct room photographs
+- Rate calculation
+- Promotions
+- Guest details
+- Booking creation
+- Confirmation
+- Modification
+- Cancellation
+- Idempotency
+- Concurrent booking attempts
+- Inventory consistency
+
+### HMS QA
+- Front desk
+- Room Rack
+- Walk-in
+- Reservations
+- Check-in
+- Check-out
+- Room moves
+- Housekeeping
+- Maintenance
+- Guest CRM
+- Guest services
+- Restaurant
+- Banquet
+- Finance
+- Reports
+
+### CMS QA
+- Create
+- Edit
+- Delete
+- Publish
+- Unpublish
+- Preview
+- Media upload
+- Image replacement
+- Room gallery management
+- Multilingual editing
+
+### Integration QA
+- Connection test
+- External mapping
+- Sync
+- Webhooks
+- Duplicate prevention
+- Retry
+- Conflict
+- Reconciliation
+
+### Security QA
+- Authentication
+- RBAC
+- RLS
+- Public endpoints
+- Private guest data
+- Credential storage
+- Admin claiming
+- Session expiration
+
+### Deployment QA
+- Build
+- Environment variables
+- Database migrations
+- Persistent data
+- Backups
+- HTTPS
+- Production configuration
+- Rollback
+
+==================================================
+PART 18 — VISUAL REVIEW AND OWNER ACCEPTANCE
+==================================================
+
+Create a visual review checklist for the hotel owner.
+
+Provide previews of:
+1. Homepage
+2. Accommodation listing
+3. Each individual room page
+4. Room photo gallery
+5. Booking search
+6. Visual room selection
+7. Booking details and confirmation
+8. CMS dashboard
+9. Front desk dashboard
+10. Room Rack
+11. Housekeeping
+12. Finance
+13. Reports
+14. Mobile PWA
+15. QR Guest Hub
+
+Do not mark the visual design approved automatically.
+
+Allow the owner to review and request corrections.
+
+The website must not be considered ready for public launch until the owner confirms the actual hotel images, room information, prices, policies and major page designs.
+
+==================================================
+PART 19 — IMPLEMENTATION EXECUTION PLAN
+==================================================
+
+Work in these phases:
+
+PHASE 1 — Existing Project Inspection and Gap Analysis
+- Inspect every existing file and module.
+- Identify demo content.
+- Identify incorrect images.
+- Identify missing pages.
+- Identify incomplete HMS modules.
+- Identify database inconsistencies.
+- Produce a gap report.
+
+PHASE 2 — Real Content and Asset Correction
+- Collect official assets.
+- Match photos to room categories.
+- Build asset library.
+- Correct content.
+- Create missing asset report.
+
+PHASE 3 — Website Redesign and Detailed Content
+- Complete all public pages.
+- Complete room details.
+- Build proper galleries.
+- Improve visual design.
+- Optimize mobile.
+
+PHASE 4 — CMS Completion
+- Complete every CMS module.
+- Complete media management.
+- Complete multilingual editing.
+- Complete publishing workflows.
+
+PHASE 5 — Visual Booking Engine
+- Real room photographs.
+- Room details.
+- Availability.
+- Rate selection.
+- Pricing.
+- Guest details.
+- Booking.
+- Confirmation.
+
+PHASE 6 — Complete HMS/PMS
+- Front desk.
+- Reservations.
+- Room Rack.
+- Housekeeping.
+- Maintenance.
+- CRM.
+- Services.
+- Restaurant.
+- Events.
+- Finance.
+- Reports.
+
+PHASE 7 — API and Database Integrity
+- Audit runtime database.
+- Resolve SQLite/PostgreSQL architecture.
+- Complete booking API.
+- Verify transactional integrity.
+
+PHASE 8 — Integration Architecture
+- Third-party adapters.
+- External mapping.
+- Sync.
+- Webhooks.
+- Retry.
+- Conflict resolution.
+
+PHASE 9 — Mobile, PWA and QR
+- Guest experience.
+- Staff experience.
+- QR service workflows.
+
+PHASE 10 — Security, QA and Owner Review
+- Independent testing.
+- Security verification.
+- Visual review.
+- Missing data report.
+- Owner acceptance.
+
+PHASE 11 — Production Deployment
+- Production database.
+- Secrets.
+- Hosting.
+- Domain.
+- HTTPS.
+- Backups.
+- Monitoring.
+- Final live tests.
+
+==================================================
+PART 20 — STRICT EXECUTION RULES
+==================================================
+
+1. Do not treat the previous demo implementation as complete.
+2. Do not replace real hotel photos with stock or AI images.
+3. Do not invent room specifications.
+4. Do not invent hotel policies or prices.
+5. Do not show fake booking availability.
+6. Do not create fake operational dashboard data.
+7. Do not create non-functional buttons.
+8. Do not use frontend-only mock workflows for critical HMS operations.
+9. Do not fake payment or third-party integrations.
+10. Do not claim a test passed unless it was actually executed.
+11. Do not deploy before critical issues are resolved.
+12. Do not discard existing data.
+13. Do not mark incomplete modules as completed.
+14. Preserve the official logo and brand colors.
+15. Keep the system modular, scalable and API-first.
+
+Maintain a project checklist with:
+
+- Not Started
+- In Progress
+- Completed
+- Blocked
+- Tested
+- Owner Review Required
+
+For each module, report:
+- What exists
+- What was incomplete
+- What was corrected
+- What was implemented
+- What was actually tested
+- What still requires hotel information
+- What still requires owner approval
+
+==================================================
+FINAL OBJECTIVE
+==================================================
+
+Deliver a genuine, complete, premium digital hospitality ecosystem for Hotel Ananda Pashupati.
+
+The final platform must include:
+
+A. A real, detailed, image-rich hotel website.
+
+B. Verified hotel room pages with actual photographs and full room information.
+
+C. A visual booking journey where guests can inspect the real room before booking.
+
+D. A fully functional multilingual CMS.
+
+E. A complete operational internal HMS/PMS.
+
+F. An independent API-first booking engine.
+
+G. Future-ready third-party PMS/HMS and channel integration architecture.
+
+H. Guest and staff mobile/PWA experiences.
+
+I. QR guest services.
+
+J. Real operational reporting, finance and administration.
+
+K. Secure, persistent production database and deployment architecture.
+
+Start with PHASE 1.
+
+Inspect the existing codebase before changing it.
+
+Provide a detailed gap analysis and implementation roadmap.
+
+Then continue implementing the missing and incomplete functionality phase by phase.
+
+If original hotel photographs or verified information are missing, explicitly list the exact assets and details required from the owner. Never fill these gaps with invented material.
+
+The project is complete only when the website, booking journey, CMS and internal hotel management workflows are genuinely functional, visually reviewed and independently tested.

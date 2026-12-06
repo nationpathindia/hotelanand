@@ -1,0 +1,57 @@
+# Cloudflare Pages Headers Configuration
+# https://developers.cloudflare.com/pages/platform/headers/
+
+/*
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(self)
+  Cache-Control: public, max-age=0, must-revalidate
+
+# Static assets - long-term caching with immutable
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# HTML files - no cache for SPA
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+# Service worker - no cache
+/sw.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+# Manifest - no cache
+/manifest.json
+  Cache-Control: public, max-age=0, must-revalidate
+
+# API routes - no cache, CORS for subdomain
+/api/*
+  Access-Control-Allow-Origin: https://hotelanand.com
+  Access-Control-Allow-Methods: GET, POST, PUT, PATCH, DELETE, OPTIONS
+  Access-Control-Allow-Headers: Content-Type, Authorization, Idempotency-Key, X-Event-ID, X-Ananda-Signature
+  Access-Control-Allow-Credentials: true
+  Cache-Control: no-store, private
+  Vary: Origin
+
+# Health check - allow public
+/api/v1/health
+  Cache-Control: public, max-age=60
+
+# SEO files
+/sitemap.xml
+  Cache-Control: public, max-age=3600
+  Content-Type: application/xml
+
+/robots.txt
+  Cache-Control: public, max-age=3600
+  Content-Type: text/plain
+
+# Google Hotels feed
+/api/v1/google-hotels/feed.xml
+  Cache-Control: public, max-age=3600
+  Content-Type: application/xml
+
+# OpenAPI spec
+/api/v1/openapi.json
+  Cache-Control: public, max-age=3600
+  Content-Type: application/json

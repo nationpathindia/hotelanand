@@ -1,0 +1,21 @@
+# Cloudflare Pages Redirects Configuration
+# https://developers.cloudflare.com/pages/platform/redirects/
+
+# API routes should not be rewritten to index.html
+/api/*  /api/:splat  200
+
+# Health check
+/api/v1/health  /api/v1/health  200
+
+# SEO files
+/sitemap.xml  /sitemap.xml  200
+/robots.txt  /robots.txt  200
+
+# Google Hotels feed
+/api/v1/google-hotels/feed.xml  /api/v1/google-hotels/feed.xml  200
+
+# OpenAPI spec
+/api/v1/openapi.json  /api/v1/openapi.json  200
+
+# SPA fallback - all other routes serve index.html
+/*  /index.html  200

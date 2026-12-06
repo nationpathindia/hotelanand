@@ -1,0 +1,45 @@
+# Hotel Ananda Pashupati — Cloudflare Workers / Pages / Tunnel Deployment Template
+# Copy to `wrangler.toml` when connecting Cloudflare CLI (`npx wrangler`).
+# NOTE: Because the active backend (`server.ts`) uses Express + better-sqlite3 + local `fs`
+# and Node `crypto`, host the backend either on Cloudflare Containers / Node VPS / Cloud Run
+# (or expose locally for client review via `cloudflared tunnel --url http://127.0.0.1:3000`),
+# OR connect Cloudflare Pages (`dist/`) + Supabase Postgres + Storage when completing cloud port.
+
+name = "hotel-ananda-pashupati"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+
+[vars]
+NODE_ENV = "production"
+PUBLIC_SITE_URL = "https://hotelanand.com"
+EMAIL_FROM_NAME = "Hotel Ananda Pashupati"
+
+# Required secrets (configure via `npx wrangler secret put <KEY>` — NEVER commit real values here):
+# - APP_URL
+# - SUPABASE_URL
+# - SUPABASE_ANON_KEY
+# - SUPABASE_SERVICE_ROLE_KEY
+# - R2_ACCOUNT_ID
+# - R2_ACCESS_KEY_ID
+# - R2_SECRET_ACCESS_KEY
+# - R2_BUCKET
+# - R2_PUBLIC_URL
+# - SESSION_SECRET
+# - CREDENTIAL_ENCRYPTION_KEY
+# - RESEND_API_KEY
+# - EMAIL_FROM
+# - GEMINI_API_KEY
+# - DEFAULT_SUPERADMIN_EMAIL
+# - DEFAULT_SUPERADMIN_PASSWORD
+#
+# Optional Cloudflare R2 native binding (for Workers / Containers):
+# [[r2_buckets]]
+# binding = "MEDIA_BUCKET"
+# bucket_name = "ananda-media"
+#
+# Client build-time variable (set in Cloudflare build settings or `.env`):
+# - VITE_GOOGLE_MAPS_API_KEY

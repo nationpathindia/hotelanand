@@ -1,0 +1,343 @@
+import crypto from 'crypto';
+import fs from 'fs';
+import path from 'path';
+import { inspectImageDimensions } from './sanitize.ts';
+
+export const LOCAL_UPLOAD_DIR = path.resolve(process.cwd(), 'public', 'uploads');
+
+function ensureLocalUploadDir(): void {
+  if (!fs.existsSync(LOCAL_UPLOAD_DIR)) {
+    fs.mkdirSync(LOCAL_UPLOAD_DIR, { recursive: true });
+  }
+}
+
+interface R2Config {
+  accountId: string;
+  accessKeyId: string;
+  secretAccessKey: string;
+  bucket: string;
+  publicBaseUrl: string;
+}
+
+function getR2Config(): R2Config | null {
+  const accountId = String(process.env.R2_ACCOUNT_ID || '').trim();
+  const accessKeyId = String(process.env.R2_ACCESS_KEY_ID || '').trim();
+  const secretAccessKey = String(process.env.R2_SECRET_ACCESS_KEY || '').trim();
+  const bucket = String(process.env.R2_BUCKET || '').trim();
+  if (!accountId || !accessKeyId || !secretAccessKey || !bucket) {
+    return null;
+  }
+  return {
+    accountId,
+    accessKeyId,
+    secretAccessKey,
+    bucket,
+    publicBaseUrl: String(process.env.R2_PUBLIC_URL || '').trim().replace(/\/+$/, ''),
+  };
+}
+
+export function isR2Configured(): boolean {
+  return getR2Config() !== null;
+}
+
+export function getMediaStorageStatus() {
+  const cfg = getR2Config();
+  return {
+    driver: cfg ? ('cloudflare_r2' as const) : ('local_uploads' as const),
+    r2_configured: Boolean(cfg),
+    r2_public_cdn_configured: Boolean(cfg?.publicBaseUrl),
+    r2_bucket: cfg?.bucket || null,
+  };
+}
+
+function sha256Hex(data: Buffer | string): string {
+  return crypto.createHash('sha256').update(data).digest('hex');
+}
+
+function hmacSha256(key: Buffer | string, data: string): Buffer {
+  return crypto.createHmac('sha256', key).update(data, 'utf8').digest();
+}
+
+function encodeObjectKey(key: string): string {
+  return key
+    .split('/')
+    .filter(Boolean)
+    .map((segment) => encodeURIComponent(segment))
+    .join('/');
+}
+
+async function signedR2Request(params: {
+  cfg: R2Config;
+  method: 'GET' | 'PUT' | 'DELETE';
+  objectKey: string;
+  body?: Buffer;
+  headers?: Record<string, string>;
+}): Promise<globalThis.Response> {
+  const { cfg, method, objectKey, body, headers = {} } = params;
+  const host = `${cfg.accountId}.r2.cloudflarestorage.com`;
+  const cleanKey = objectKey.replace(/^\/+/, '');
+  const canonicalUri = `/${encodeURIComponent(cfg.bucket)}/${encodeObjectKey(cleanKey)}`;
+  const url = `https://${host}${canonicalUri}`;
+
+  const now = new Date();
+  const amzDate = now.toISOString().replace(/[:-]|\.\d{3}/g, '');
+  const dateStamp = amzDate.slice(0, 8);
+  const region = 'auto';
+  const service = 's3';
+
+  const payloadHash = body ? sha256Hex(body) : 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855';
+
+  const normalizedHeaders: Record<string, string> = {
+    host,
+    'x-amz-content-sha256': payloadHash,
+    'x-amz-date': amzDate,
+  };
+  for (const [k, v] of Object.entries(headers)) {
+    normalizedHeaders[k.toLowerCase()] = v.trim();
+  }
+
+  const sortedKeys = Object.keys(normalizedHeaders).sort();
+  const canonicalHeaders = sortedKeys.map((k) => `${k}:${normalizedHeaders[k]}\n`).join('');
+  const signedHeaders = sortedKeys.join(';');
+
+  const canonicalRequest = [
+    method,
+    canonicalUri,
+    '',
+    canonicalHeaders,
+    signedHeaders,
+    payloadHash,
+  ].join('\n');
+
+  const credentialScope = `${dateStamp}/${region}/${service}/aws4_request`;
+  const stringToSign = [
+    'AWS4-HMAC-SHA256',
+    amzDate,
+    credentialScope,
+    sha256Hex(canonicalRequest),
+  ].join('\n');
+
+  const kDate = hmacSha256(`AWS4${cfg.secretAccessKey}`, dateStamp);
+  const kRegion = hmacSha256(kDate, region);
+  const kService = hmacSha256(kRegion, service);
+  const kSigning = hmacSha256(kService, 'aws4_request');
+  const signature = crypto.createHmac('sha256', kSigning).update(stringToSign, 'utf8').digest('hex');
+
+  const authorization = `AWS4-HMAC-SHA256 Credential=${cfg.accessKeyId}/${credentialScope}, SignedHeaders=${signedHeaders}, Signature=${signature}`;
+
+  const fetchHeaders: Record<string, string> = {
+    Authorization: authorization,
+    'x-amz-content-sha256': payloadHash,
+    'x-amz-date': amzDate,
+    ...headers,
+  };
+
+  return fetch(url, {
+    method,
+    headers: fetchHeaders,
+    body: body ? new Uint8Array(body) : undefined,
+  });
+}
+
+export function detectImageType(buf: Buffer): { ext: string; mime: string } | null {
+  if (buf.length < 12) return null;
+  if (buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47) {
+    return { ext: 'png', mime: 'image/png' };
+  }
+  if (buf[0] === 0xff && buf[1] === 0xd8 && buf[2] === 0xff) {
+    return { ext: 'jpg', mime: 'image/jpeg' };
+  }
+  if (
+    buf.subarray(0, 4).toString('ascii') === 'RIFF' &&
+    buf.subarray(8, 12).toString('ascii') === 'WEBP'
+  ) {
+    return { ext: 'webp', mime: 'image/webp' };
+  }
+  return null;
+}
+
+export interface StoredAssetResult {
+  url: string;
+  filename: string;
+  width: number;
+  height: number;
+  fileSize: number;
+  storage: 'cloudflare_r2' | 'local_uploads';
+  objectKey: string;
+}
+
+export async function storeImageBase64(
+  base64Data: string,
+  originalName: string,
+  options: { folder?: 'media' | 'kyc'; isPrivate?: boolean } = {}
+): Promise<StoredAssetResult> {
+  const folder = options.folder || 'media';
+  const isPrivate = Boolean(options.isPrivate);
+  const stripped = base64Data.includes(',') ? base64Data.split(',')[1] : base64Data;
+  const buf = Buffer.from(stripped, 'base64');
+  if (buf.length === 0 || buf.length > 5 * 1024 * 1024) {
+    throw new Error('Image must be valid and under 5 MB.');
+  }
+  const detected = detectImageType(buf);
+  if (!detected) {
+    throw new Error('Only PNG, JPEG, or WEBP images are allowed.');
+  }
+  const dims = inspectImageDimensions(buf);
+  const safeBase =
+    path
+      .basename(originalName || 'upload', path.extname(originalName || ''))
+      .replace(/[^a-zA-Z0-9_-]/g, '-')
+      .slice(0, 32) || 'asset';
+  const finalName = `${safeBase}-${Date.now()}-${crypto.randomBytes(3).toString('hex')}.${detected.ext}`;
+  const objectKey = `${folder}/${finalName}`;
+
+  const r2 = getR2Config();
+  if (r2) {
+    const cacheControl = isPrivate ? 'private, no-store' : 'public, max-age=31536000, immutable';
+    const resp = await signedR2Request({
+      cfg: r2,
+      method: 'PUT',
+      objectKey,
+      body: buf,
+      headers: {
+        'content-type': detected.mime,
+        'cache-control': cacheControl,
+      },
+    });
+    if (!resp.ok) {
+      const text = await resp.text().catch(() => '');
+      throw new Error(`Cloudflare R2 upload failed (${resp.status}): ${text.slice(0, 140)}`);
+    }
+    const url =
+      !isPrivate && r2.publicBaseUrl
+        ? `${r2.publicBaseUrl}/${objectKey}`
+        : `/api/v1/r2/${objectKey}`;
+    return {
+      url,
+      filename: finalName,
+      width: dims.width,
+      height: dims.height,
+      fileSize: buf.length,
+      storage: 'cloudflare_r2',
+      objectKey,
+    };
+  }
+
+  ensureLocalUploadDir();
+  const resolved = path.resolve(LOCAL_UPLOAD_DIR, finalName);
+  if (!resolved.startsWith(LOCAL_UPLOAD_DIR + path.sep)) {
+    throw new Error('Invalid upload destination path.');
+  }
+  fs.writeFileSync(resolved, buf);
+  return {
+    url: `/uploads/${finalName}`,
+    filename: finalName,
+    width: dims.width,
+    height: dims.height,
+    fileSize: buf.length,
+    storage: 'local_uploads',
+    objectKey: finalName,
+  };
+}
+
+export async function storeSvgBuffer(cleanBuf: Buffer, originalName: string): Promise<StoredAssetResult> {
+  const safeBase =
+    path
+      .basename(originalName || 'vector', path.extname(originalName || ''))
+      .replace(/[^a-zA-Z0-9_-]/g, '-')
+      .slice(0, 32) || 'vector';
+  const finalName = `${safeBase}-${Date.now()}-${crypto.randomBytes(2).toString('hex')}.svg`;
+  const objectKey = `svg/${finalName}`;
+
+  const r2 = getR2Config();
+  if (r2) {
+    const resp = await signedR2Request({
+      cfg: r2,
+      method: 'PUT',
+      objectKey,
+      body: cleanBuf,
+      headers: {
+        'content-type': 'image/svg+xml; charset=utf-8',
+        'cache-control': 'public, max-age=31536000, immutable',
+      },
+    });
+    if (!resp.ok) {
+      const text = await resp.text().catch(() => '');
+      throw new Error(`Cloudflare R2 SVG upload failed (${resp.status}): ${text.slice(0, 140)}`);
+    }
+    const url = r2.publicBaseUrl ? `${r2.publicBaseUrl}/${objectKey}` : `/api/v1/r2/${objectKey}`;
+    return {
+      url,
+      filename: finalName,
+      width: 0,
+      height: 0,
+      fileSize: cleanBuf.length,
+      storage: 'cloudflare_r2',
+      objectKey,
+    };
+  }
+
+  ensureLocalUploadDir();
+  const dest = path.resolve(LOCAL_UPLOAD_DIR, finalName);
+  if (!dest.startsWith(LOCAL_UPLOAD_DIR + path.sep)) {
+    throw new Error('Invalid destination path');
+  }
+  fs.writeFileSync(dest, cleanBuf);
+  return {
+    url: `/uploads/${finalName}`,
+    filename: finalName,
+    width: 0,
+    height: 0,
+    fileSize: cleanBuf.length,
+    storage: 'local_uploads',
+    objectKey: finalName,
+  };
+}
+
+export async function deleteStoredAsset(assetUrl: string): Promise<void> {
+  if (!assetUrl) return;
+  if (assetUrl.startsWith('/uploads/')) {
+    const candidate = path.resolve(LOCAL_UPLOAD_DIR, path.basename(assetUrl));
+    if (candidate.startsWith(LOCAL_UPLOAD_DIR + path.sep) && fs.existsSync(candidate)) {
+      fs.unlinkSync(candidate);
+    }
+    return;
+  }
+
+  const r2 = getR2Config();
+  if (!r2) return;
+
+  let objectKey = '';
+  if (assetUrl.startsWith('/api/v1/r2/')) {
+    objectKey = assetUrl.slice('/api/v1/r2/'.length).split('?')[0];
+  } else if (r2.publicBaseUrl && assetUrl.startsWith(`${r2.publicBaseUrl}/`)) {
+    objectKey = assetUrl.slice(r2.publicBaseUrl.length + 1).split('?')[0];
+  }
+
+  if (objectKey && /^(media|svg|kyc)\/[a-zA-Z0-9._-]+$/.test(objectKey)) {
+    await signedR2Request({ cfg: r2, method: 'DELETE', objectKey }).catch(() => undefined);
+  }
+}
+
+export async function fetchR2Object(objectKey: string): Promise<{
+  buffer: Buffer;
+  contentType: string;
+  cacheControl: string;
+} | null> {
+  const r2 = getR2Config();
+  if (!r2) return null;
+  const cleanKey = objectKey.replace(/^\/+/, '');
+  if (!/^(media|svg|kyc)\/[a-zA-Z0-9._-]+$/.test(cleanKey)) {
+    return null;
+  }
+  const resp = await signedR2Request({ cfg: r2, method: 'GET', objectKey: cleanKey });
+  if (!resp.ok) return null;
+  const arr = await resp.arrayBuffer();
+  return {
+    buffer: Buffer.from(arr),
+    contentType: resp.headers.get('content-type') || 'application/octet-stream',
+    cacheControl: cleanKey.startsWith('kyc/')
+      ? 'private, no-store'
+      : 'public, max-age=31536000, immutable',
+  };
+}

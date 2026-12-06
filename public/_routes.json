@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "include": ["/*"],
+  "exclude": ["/api/*", "/_headers", "/_redirects"],
+  "fallback": "/index.html"
+}

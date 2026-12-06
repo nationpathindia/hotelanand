@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Ananda Pashupati — Digital Hospitality Platform",
+  "description": "Complete hospitality website, multilingual CMS, internal HMS/PMS, and API-first booking engine for Hotel Ananda Pashupati, Kathmandu, Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

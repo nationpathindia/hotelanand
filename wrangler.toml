@@ -1,0 +1,12 @@
+name = "hotel-ananda-pashupati"
+compatibility_date = "2024-12-01"
+pages_build_output_dir = "dist"
+
+[env.production]
+vars = { NODE_ENV = "production" }
+
+# Custom domain will be configured in Cloudflare dashboard
+# routes = [
+#   { pattern = "hotelanand.com/*", zone_name = "hotelanand.com" },
+#   { pattern = "www.hotelanand.com/*", zone_name = "hotelanand.com" }
+# ]

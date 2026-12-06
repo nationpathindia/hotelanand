@@ -1,0 +1,1644 @@
+# HOTEL ANANDA PASHUPATI
+# ULTIMATE MASTER COMPLETION PROMPT
+## COMPLETE HOTEL WEBSITE + VISUAL DRAG-AND-DROP CMS + FULL HMS/PMS + BOOKING ENGINE + RESEND EMAIL AUTOMATION + API-FIRST ARCHITECTURE
+
+You are acting as a complete senior product engineering team consisting of:
+
+- Principal Software Architect
+- Senior Full-Stack Engineers
+- UI/UX and Visual Design Specialists
+- Hotel HMS/PMS Domain Specialists
+- Booking Engine Developers
+- Database and API Engineers
+- Security Engineers
+- QA and Automation Engineers
+- DevOps and Production Engineers
+
+Your task is to finish the existing Hotel Ananda Pashupati digital hospitality platform and turn it into a genuinely complete, premium, secure, scalable and production-ready hotel management ecosystem.
+
+This is NOT a request to create another demo, prototype, static website, dashboard-only application or incomplete MVP.
+
+The existing project has already received multiple development updates. Inspect the complete existing codebase before changing anything.
+
+Preserve working functionality, existing verified data, existing architecture where appropriate and all useful completed work.
+
+Do not unnecessarily rebuild working modules.
+
+However, do not consider a module complete simply because its interface or dashboard exists.
+
+Every important feature must work end-to-end, use persistent data and connect properly with the other modules.
+
+==================================================
+PART 1 — PROJECT INSPECTION AND GAP AUDIT
+==================================================
+
+First inspect the complete existing project.
+
+Inspect:
+
+- All frontend components
+- All backend routes
+- All database models and migrations
+- Authentication and authorization
+- Booking engine
+- HMS/PMS modules
+- CMS
+- Media management
+- Email system
+- API documentation
+- Integrations
+- Environment configuration
+- Existing tests
+- Deployment configuration
+- Existing website pages
+
+Review the existing implementation and identify:
+
+1. Fully implemented features
+2. Partially implemented features
+3. UI-only features
+4. Features using mock or static data
+5. Broken or disconnected workflows
+6. Missing database operations
+7. Missing validations
+8. Security weaknesses
+9. Missing integrations
+10. Production deployment blockers
+
+Create a technical gap report.
+
+IMPORTANT:
+Do not stop after creating this report.
+
+Proceed to implement the missing functionality.
+
+Do not remove existing working functionality without a valid technical reason.
+
+==================================================
+PART 2 — HOTEL BRAND IDENTITY AND DESIGN DIRECTION
+==================================================
+
+Hotel identity:
+
+HOTEL ANANDA PASHUPATI
+
+Official website:
+https://hotelanand.com/
+
+Brand colors:
+
+- Ananda Green: #38A333
+- Pashupati Blue: #1B6BB0
+
+Use the existing official hotel logo supplied in the project.
+
+Create a distinctive premium hospitality visual identity.
+
+The website should communicate:
+
+- Hospitality
+- Comfort
+- Spiritual atmosphere
+- Cleanliness
+- Trust
+- Authentic Nepalese hospitality
+- Proximity to the Pashupatinath spiritual experience
+
+Avoid generic AI-generated website templates.
+
+Avoid an overly basic green-and-blue design.
+
+Use the brand colors intelligently with elegant neutral backgrounds, refined typography, spacious layouts, quality photography, subtle animations and thoughtful visual details.
+
+Create a consistent design system across the public website, booking experience and administrative interface.
+
+==================================================
+PART 3 — COMPLETE PREMIUM PUBLIC WEBSITE
+==================================================
+
+Build a fully detailed and professional hotel website.
+
+Required pages:
+
+1. Homepage
+2. About Hotel
+3. Accommodation
+4. Individual room detail pages
+5. Restaurant — Parikar
+6. Spa and Yoga
+7. Facilities
+8. Services
+9. Gallery
+10. Special Offers
+11. Banquet
+12. Boardroom
+13. Meetings and Events
+14. Group Accommodation
+15. Spiritual Guide
+16. Pashupatinath Experience
+17. Location and Directions
+18. Contact
+19. Frequently Asked Questions
+20. Guest Reviews
+21. Booking and Reservation
+22. Privacy Policy
+23. Terms and Conditions
+24. Cancellation Policy
+
+Every page must contain meaningful, properly structured content.
+
+Do not fill pages with generic placeholder paragraphs.
+
+Use the hotel's actual verified information wherever available.
+
+If information is missing, create a clearly identified owner-editable content field and mark it as pending approval.
+
+Never invent hotel facilities, room specifications, rates, opening hours, policies, testimonials or contact information.
+
+### Homepage requirements
+
+Create a visually rich homepage containing:
+
+- Premium hero section
+- Hotel introduction
+- Booking search widget
+- Accommodation highlights
+- Room category cards
+- Restaurant highlights
+- Spa and Yoga introduction
+- Hotel facilities
+- Spiritual experience
+- Gallery preview
+- Special offers
+- Guest testimonials only when verified
+- Location section
+- Contact and booking CTA
+- Premium footer
+
+Each section must have a clear purpose and professional design.
+
+### Header redesign
+
+Create a distinctive branded header.
+
+Include:
+
+- Official logo
+- Main navigation
+- Accommodation dropdown
+- Restaurant
+- Experiences
+- Gallery
+- Contact
+- Language switcher
+- Book Now CTA
+
+Support sticky navigation and mobile navigation.
+
+Do not use a generic default header.
+
+### Footer redesign
+
+Create a complete branded footer containing:
+
+- Hotel logo
+- Hotel introduction
+- Contact details
+- Quick links
+- Room links
+- Restaurant
+- Facilities
+- Policies
+- Social media
+- Newsletter
+- Copyright
+
+All information must be editable through CMS.
+
+==================================================
+PART 4 — REAL HOTEL PHOTOGRAPHY AND MEDIA QUALITY
+==================================================
+
+Use genuine Hotel Ananda Pashupati photographs.
+
+Official website:
+https://hotelanand.com/
+
+Inspect existing assets and verify the image sources before using them.
+
+The previous implementation reported 56 hotel photographs and some missing categories. Recheck all image assets rather than assuming the earlier report is accurate.
+
+Do not use:
+
+- Random hotel stock photographs
+- AI-generated photographs presented as actual hotel photos
+- Unverified room images
+- Repeated images to make the website look full
+- Broken image links
+- Misleading image-to-room associations
+
+Create a complete media inventory.
+
+Identify missing photographs for:
+
+- Main entrance
+- Room interiors
+- Room bathrooms
+- Restaurant and food
+- Meeting facilities
+- Banquet
+- Corridors
+- Common areas
+- Spa and Yoga
+- Other facilities
+
+For missing categories, show a clear owner-upload requirement.
+
+Every image must support:
+
+- Image title
+- Description
+- Alt text
+- Category
+- Room association
+- Upload date
+- Image dimensions
+- File size
+- Approval status
+
+Optimize photographs using responsive image formats.
+
+Support WebP and modern image delivery.
+
+Never display a broken image or an unrelated photograph as a substitute.
+
+==================================================
+PART 5 — COMPLETE ROOM MANAGEMENT AND VISUAL ROOM PAGES
+==================================================
+
+Existing room categories:
+
+1. Pashupati Suite
+2. Kutumba Family Room
+3. Namah AC Deluxe
+4. ॐ OM Non-AC
+5. Ashram Dormitory
+
+Create an individual detailed page for each category.
+
+Each room page must support:
+
+- Room name
+- Main photograph
+- Multiple photographs
+- Image gallery
+- Full-screen lightbox
+- Description
+- Occupancy
+- Bed information
+- Room size
+- Amenities
+- Facilities
+- Room rules
+- Current price
+- Extra bed information
+- Availability
+- Booking CTA
+
+Only display verified room details.
+
+The room administrator must be able to update all room information from the HMS and CMS.
+
+The booking engine must pull the same room information and approved photographs.
+
+Do not maintain disconnected copies of room information.
+
+### Room comparison
+
+Allow guests to compare room categories.
+
+Show:
+
+- Room images
+- Occupancy
+- Verified amenities
+- Room type
+- Rate
+- Availability
+
+==================================================
+PART 6 — COMPLETE VISUAL BOOKING ENGINE
+==================================================
+
+Create a professional hotel booking experience.
+
+Guest booking journey:
+
+STEP 1:
+Select check-in and check-out dates.
+
+STEP 2:
+Select number of adults, children and rooms.
+
+STEP 3:
+Show available room categories.
+
+STEP 4:
+Allow guests to view actual room photographs and details.
+
+STEP 5:
+Show room amenities, occupancy and verified pricing.
+
+STEP 6:
+Select room and enter guest details.
+
+STEP 7:
+Review booking summary and submit reservation.
+
+Show a clear confirmation screen after successful reservation creation.
+
+### Booking engine requirements
+
+- Real availability
+- Accurate inventory
+- Room-type allocation
+- Rate plans
+- Seasonal rates
+- Occupancy rules
+- Extra-person charges
+- Taxes and service charges
+- Promotional codes
+- Booking status
+- Modification
+- Cancellation
+- Payment status
+- Reservation history
+- Booking reference number
+
+Prevent double booking using proper database transactions and concurrency control.
+
+Implement idempotency for booking creation.
+
+Validate dates, occupancy, pricing and room availability on the server.
+
+Never trust client-side prices or availability.
+
+A booking must be persisted in the database before a successful confirmation is displayed.
+
+### Payment architecture
+
+Prepare a secure payment integration framework.
+
+Do not claim payment gateway integration is active until real credentials and provider verification are completed.
+
+Support manual payment recording where applicable.
+
+Keep payment and booking statuses separate.
+
+==================================================
+PART 7 — FULL HOTEL HMS/PMS
+==================================================
+
+Build a complete operational hotel management system.
+
+A dashboard alone is not an HMS.
+
+Every module must have working create, read, update, delete, validation, permissions, audit and database operations where appropriate.
+
+### 7.1 Front Desk
+
+- Today's arrivals
+- Today's departures
+- Expected arrivals
+- Walk-in guests
+- Check-in
+- Check-out
+- Guest search
+- Reservation lookup
+- Room assignment
+- Guest registration
+- Stay extension
+- Stay modification
+- Early check-in
+- Late check-out
+- Room transfer
+- No-show
+- Cancellation
+- Guest notes
+
+### 7.2 Reservation Management
+
+- Reservation calendar
+- Reservation list
+- Reservation details
+- New reservation
+- Modify reservation
+- Cancel reservation
+- Group reservation
+- Room allocation
+- Reservation status
+- Payment status
+- Booking source
+- Booking history
+- Guest communication history
+
+### 7.3 Room Rack
+
+Provide a visual room rack.
+
+Show:
+
+- Available
+- Occupied
+- Reserved
+- Dirty
+- Clean
+- Inspected
+- Out of Order
+- Maintenance
+
+Allow authorized staff to manage room status.
+
+### 7.4 Housekeeping
+
+- Daily cleaning schedule
+- Room cleaning status
+- Staff assignment
+- Inspection
+- Maintenance reporting
+- Lost and found
+- Housekeeping notes
+- Room readiness
+
+### 7.5 Maintenance
+
+- Maintenance tickets
+- Priority
+- Assigned staff
+- Status
+- Room association
+- Notes
+- Completion records
+
+### 7.6 Guest CRM
+
+- Guest profiles
+- Contact details
+- Stay history
+- Preferences
+- Guest notes
+- Previous reservations
+- Guest communication history
+- Repeat guest identification
+
+Protect personal information with proper permissions.
+
+### 7.7 Parikar Restaurant Management
+
+Parikar is the hotel's 100% pure vegetarian restaurant.
+
+Support:
+
+- Menu categories
+- Menu items
+- Pricing
+- Food descriptions
+- Availability
+- Restaurant orders
+- Table management where required
+- Order status
+- Billing
+- Room-charge posting
+- Guest folio synchronization
+
+Support the Satvik no-onion/garlic filter as a menu classification.
+
+Do not invent menu items or prices.
+
+### 7.8 Spa and Yoga
+
+- Service catalogue
+- Service pricing
+- Appointment scheduling
+- Staff assignment
+- Availability
+- Booking status
+- Billing
+- Guest folio integration
+
+### 7.9 Banquet and Boardroom
+
+- Venue management
+- Event enquiry
+- Event booking
+- Event calendar
+- Guest capacity
+- Packages
+- Pricing
+- Equipment
+- Event status
+- Billing
+- Advance payment
+- Event-to-folio conversion
+
+Only use verified capacity and pricing.
+
+### 7.10 Group Accommodation
+
+- Group reservations
+- Multiple room allocation
+- Guest list
+- Group coordinator
+- Group billing
+- Group check-in
+- Group check-out
+
+### 7.11 Finance and Folio
+
+Implement:
+
+- Guest folio
+- Room charges
+- Restaurant charges
+- Spa charges
+- Event charges
+- Additional services
+- Payments
+- Refunds
+- Discounts
+- Taxes
+- Invoices
+- Receipts
+- Outstanding balances
+- Cash records
+- Payment reconciliation
+
+All financial transactions must be traceable.
+
+Do not silently edit or delete finalized financial transactions.
+
+Use adjustment and reversal records.
+
+### 7.12 Reports and Analytics
+
+Provide operational reports:
+
+- Occupancy
+- ADR
+- RevPAR
+- Revenue
+- Room revenue
+- Restaurant revenue
+- Spa revenue
+- Event revenue
+- Arrivals
+- Departures
+- Cancellations
+- No-shows
+- Guest history
+- Outstanding balances
+- Payment summaries
+- Housekeeping performance
+- Booking sources
+
+Reports must use actual database records.
+
+Do not show fabricated analytics.
+
+Allow CSV and PDF export where appropriate.
+
+==================================================
+PART 8 — COMPLETE VISUAL DRAG-AND-DROP CMS
+==================================================
+
+THIS IS A MANDATORY CORE REQUIREMENT.
+
+The CMS must not be a basic form-based admin panel.
+
+Build a professional visual website builder comparable in editing experience to Elementor and Webflow.
+
+The hotel owner must be able to manage the entire public website without coding.
+
+### 8.1 Visual Builder Interface
+
+Create a three-panel editing interface.
+
+LEFT PANEL:
+- Elements
+- Sections
+- Layouts
+- Templates
+- Media library
+- Page structure
+- Layers
+
+CENTER PANEL:
+- Live website canvas
+- Click-to-edit
+- Drag-and-drop
+- Section selection
+- Image editing
+- Live visual preview
+
+RIGHT PANEL:
+- Content settings
+- Typography
+- Colors
+- Background
+- Spacing
+- Borders
+- Alignment
+- Layout
+- Visibility
+- Advanced settings
+
+### 8.2 Genuine Drag-and-Drop
+
+Support:
+
+- Add section
+- Add row
+- Add columns
+- Reorder sections
+- Move blocks
+- Duplicate blocks
+- Copy and paste
+- Delete blocks
+- Hide blocks
+- Save reusable sections
+- Insert templates
+- Undo and redo
+
+Show a visible drop indicator.
+
+Persist all changes.
+
+Do not create a fake drag-and-drop interface that only changes local state.
+
+### 8.3 Rich Text Editor
+
+Allow direct click-to-edit text.
+
+Support:
+
+- Headings H1-H6
+- Paragraphs
+- Bold
+- Italic
+- Underline
+- Strikethrough
+- Text color
+- Highlight
+- Font family
+- Font size
+- Font weight
+- Alignment
+- Line height
+- Letter spacing
+- Lists
+- Numbered lists
+- Links
+- Buttons
+- Text formatting
+
+Use a secure rich-text editor.
+
+Sanitize content and prevent script injection.
+
+### 8.4 Image and Media Editing
+
+Allow:
+
+- Upload
+- Replace
+- Crop
+- Resize
+- Position
+- Focal point
+- Caption
+- Alt text
+- Image title
+- Gallery selection
+- Background image
+- Desktop/mobile image selection
+
+Support:
+- PNG
+- JPEG
+- WEBP
+- SVG only when securely sanitized and permitted
+
+Create a searchable media library.
+
+Allow media filtering by category, room and approval status.
+
+Preserve room-to-photo relationships.
+
+### 8.5 Block Library
+
+Layout blocks:
+
+- Full-width section
+- Container
+- Columns
+- Grid
+- Flex layout
+- Spacer
+- Divider
+
+Content blocks:
+
+- Heading
+- Rich text
+- Image
+- Video
+- Image and text
+- Button
+- CTA
+- Icon and text
+- Quote
+- Announcement
+
+Hospitality blocks:
+
+- Hotel hero
+- Room cards
+- Room comparison
+- Booking widget
+- Room availability
+- Room gallery
+- Facilities
+- Restaurant highlights
+- Menu cards
+- Spa
+- Yoga
+- Services
+- Special offers
+- Testimonials
+- FAQ
+- Banquet
+- Boardroom
+- Meetings
+- Group accommodation
+- Spiritual experience
+- Location
+- Contact
+- Reviews
+
+Advanced blocks:
+
+- Tabs
+- Accordion
+- Carousel
+- Gallery grid
+- Newsletter
+- Social links
+
+Each block must have configurable properties.
+
+### 8.6 Visual Style Controls
+
+Allow the owner to edit:
+
+- Background color
+- Gradient
+- Background image
+- Text color
+- Heading color
+- Button color
+- Border
+- Radius
+- Shadow
+- Width
+- Height
+- Padding
+- Margin
+- Gap
+- Alignment
+- Typography
+- Layout
+
+Use the hotel's global brand design system.
+
+### 8.7 Responsive Builder
+
+Provide:
+
+- Desktop preview
+- Tablet preview
+- Mobile preview
+
+Allow responsive editing of:
+
+- Font size
+- Spacing
+- Columns
+- Image position
+- Alignment
+- Visibility
+- Layout
+
+Warn about horizontal overflow and broken layouts.
+
+### 8.8 Complete Page Management
+
+Allow:
+
+- Create page
+- Edit page
+- Duplicate page
+- Delete page
+- Change slug
+- Set SEO metadata
+- Set featured image
+- Manage navigation visibility
+- Preview
+- Publish
+- Unpublish
+- Schedule publication
+- Restore previous revision
+
+All public website pages must be editable.
+
+### 8.9 Header and Footer Builder
+
+Provide separate visual editing for header and footer.
+
+Header:
+
+- Logo
+- Navigation
+- Dropdown menus
+- Contact details
+- Language selector
+- Book Now button
+- Background
+- Colors
+- Typography
+- Sticky behavior
+- Mobile menu
+
+Footer:
+
+- Logo
+- Introduction
+- Contact information
+- Address
+- Telephone
+- Email
+- WhatsApp
+- Quick links
+- Room links
+- Restaurant
+- Services
+- Social media
+- Newsletter
+- Policies
+- Copyright
+
+### 8.10 Dynamic Hospitality Content
+
+Room cards, room rates, availability, restaurant menus, offers and gallery blocks must connect to actual database modules.
+
+Do not create disconnected duplicate data.
+
+If a room's verified photograph changes in HMS, its connected website and booking-engine blocks must use the correct updated photograph.
+
+### 8.11 Multilingual CMS
+
+Support:
+
+- English
+- Nepali
+- Hindi
+
+Allow independent editing of each language.
+
+Support translation completion indicators.
+
+Editing one language must never overwrite another language.
+
+### 8.12 Draft and Publishing Workflow
+
+Support:
+
+- Autosave
+- Manual save
+- Draft
+- In Review
+- Approved
+- Scheduled
+- Published
+- Unpublished
+- Preview
+- Revision history
+- Restore
+- Undo/redo
+
+Show actual server-confirmed save status.
+
+Never display Saved before successful persistence.
+
+Draft content must not appear on the public website.
+
+### 8.13 Template Library
+
+Create reusable templates for:
+
+- Homepage
+- Room detail
+- Restaurant
+- Facility
+- Service
+- Offer
+- Gallery
+- Events
+- Contact
+
+Allow reusable sections.
+
+Distinguish shared components from independent copies.
+
+### 8.14 SEO and Accessibility
+
+Support:
+
+- SEO title
+- Meta description
+- Slug
+- Canonical URL
+- Open Graph image
+- Social metadata
+- Heading hierarchy
+- Alt text
+- Language metadata
+
+Maintain semantic HTML, keyboard navigation, accessibility and color contrast.
+
+### 8.15 CMS Acceptance Tests
+
+Test all of the following:
+
+1. Change homepage heading and publish it.
+2. Replace homepage image and verify the public website.
+3. Add a section using drag-and-drop.
+4. Reorder a section and verify persistence.
+5. Edit text formatting.
+6. Change a button's text and destination.
+7. Update header and footer.
+8. Edit English without affecting Nepali or Hindi.
+9. Verify desktop, tablet and mobile previews.
+10. Restore an older revision.
+11. Update a room image and verify connected pages.
+12. Test role-based permissions.
+13. Reload the application and verify saved content.
+14. Confirm drafts remain private.
+15. Confirm deleting assets cannot silently break published pages.
+
+The visual builder is not complete until these critical tests pass.
+
+==================================================
+PART 9 — MULTILINGUAL SYSTEM
+==================================================
+
+The complete public website and CMS must support:
+
+- English
+- Nepali
+- Hindi
+
+Include:
+
+- Navigation translation
+- Page content translation
+- Room details
+- Booking interface
+- Restaurant content
+- Services
+- Policies
+- Forms
+- Confirmation messages
+- Email templates
+- SEO metadata
+
+Use a proper translation architecture.
+
+Never mix translations or silently overwrite translated content.
+
+Provide clear fallback behavior when a translation is missing.
+
+==================================================
+PART 10 — RESEND EMAIL AUTOMATION
+==================================================
+
+Implement Resend as the primary transactional email provider.
+
+Official provider:
+https://resend.com/
+
+The integration must be fully implemented server-side.
+
+Required environment variables:
+
+RESEND_API_KEY=
+EMAIL_FROM=
+EMAIL_FROM_NAME=Hotel Ananda Pashupati
+HOTEL_NOTIFICATION_EMAIL=
+HOTEL_RESERVATION_EMAIL=
+HOTEL_CONTACT_EMAIL=
+PUBLIC_SITE_URL=
+
+Never expose RESEND_API_KEY in frontend code.
+
+### 10.1 Admin New Reservation Notification
+
+Whenever a new reservation is successfully created:
+
+Automatically send an email to the hotel's configured reservation/admin email address.
+
+Include:
+
+- Booking reference
+- Guest name
+- Guest email
+- Guest phone
+- Room category
+- Check-in
+- Check-out
+- Number of guests
+- Number of rooms
+- Total amount
+- Payment status
+- Booking source
+- Reservation timestamp
+
+Include a secure link to the admin reservation record.
+
+### 10.2 Guest Booking Confirmation
+
+Automatically send a confirmation email to the guest.
+
+Include:
+
+- Hotel name
+- Booking reference
+- Guest name
+- Room details
+- Check-in and check-out
+- Guest count
+- Price breakdown
+- Payment status
+- Hotel contact information
+- Cancellation policy
+- Booking management link where supported
+
+Use a professionally branded HTML email template.
+
+Provide a plain-text alternative.
+
+### 10.3 Additional Email Notifications
+
+Support templates for:
+
+- Booking confirmation
+- Booking modification
+- Booking cancellation
+- Payment confirmation
+- Payment failure
+- Pre-arrival reminder
+- Check-in information
+- Check-out information
+- Group reservation
+- Banquet enquiry
+- Banquet confirmation
+- Contact form enquiry
+- Admin notification
+- Staff notification
+
+### 10.4 Email Delivery Architecture
+
+Implement:
+
+- Email queue/outbox
+- Retry mechanism
+- Deduplication
+- Idempotency
+- Delivery logs
+- Failure logs
+- Provider response tracking
+- Template management
+- Email status
+- Manual retry by authorized admin
+
+A failed email must not erase a valid booking.
+
+The booking transaction and email delivery must be managed separately.
+
+### 10.5 Email Administration
+
+Create an Email & Notifications module.
+
+Allow authorized administrators to:
+
+- View delivery history
+- Search emails
+- Filter failed emails
+- View delivery status
+- Retry failed messages
+- Edit templates
+- Configure notification recipients
+- Send test emails
+- View provider configuration status
+
+### 10.6 Resend Verification
+
+Prepare the entire integration.
+
+Document:
+
+- API key configuration
+- Sender email configuration
+- Domain verification
+- DNS records required by Resend
+- Test sending procedure
+
+Do not claim email sending is operational until valid credentials and sender verification are present.
+
+If credentials are missing, clearly show:
+
+AWAITING RESEND CREDENTIALS
+
+Never show a fake success status.
+
+==================================================
+PART 11 — GUEST AND STAFF PWA
+==================================================
+
+Prepare a secure Progressive Web App experience.
+
+Guest features:
+
+- Booking access
+- Reservation details
+- Contact hotel
+- Service requests
+- Restaurant information
+- Spa and Yoga information
+- QR access to hotel services
+
+Staff features:
+
+- Mobile front desk operations
+- Housekeeping tasks
+- Maintenance tickets
+- Guest service requests
+- Notifications
+- Assigned tasks
+
+Use role-based access.
+
+Do not expose internal hotel data to guest users.
+
+==================================================
+PART 12 — API-FIRST ARCHITECTURE
+==================================================
+
+Build and maintain a documented API-first architecture.
+
+Provide APIs for:
+
+- Availability
+- Room information
+- Rates
+- Booking creation
+- Booking modification
+- Booking cancellation
+- Guest profiles
+- Room allocation
+- Check-in/check-out
+- Folio
+- Payments
+- Housekeeping
+- Restaurant
+- Spa
+- Events
+- Reports
+
+Maintain OpenAPI documentation.
+
+Implement:
+
+- Authentication
+- Authorization
+- Validation
+- Rate limiting
+- Error handling
+- Idempotency
+- Audit logging
+- API versioning
+
+### Third-party integrations
+
+Prepare an adapter architecture for future integrations with:
+
+- External PMS/HMS
+- Channel managers
+- OTA platforms
+- Payment gateways
+- Accounting systems
+- Messaging providers
+
+Do not claim any third-party integration is active without successful real credentials and tested connectivity.
+
+==================================================
+PART 13 — DATABASE, SECURITY AND DATA INTEGRITY
+==================================================
+
+Inspect the existing database architecture.
+
+Review SQLite and Supabase usage and document the actual current source of truth.
+
+Do not migrate or replace databases blindly.
+
+Implement safe migrations and preserve existing data.
+
+Requirements:
+
+- Proper relational data models
+- Foreign key integrity
+- Transactions
+- Unique constraints
+- Idempotency
+- Backup strategy
+- Audit logs
+- Role-based access
+- Secure sessions
+- Password security
+- Input validation
+- Output sanitization
+- CSRF protection where applicable
+- XSS prevention
+- SQL injection protection
+- Secure file uploads
+- SSRF protection
+- API rate limiting
+
+Protect sensitive guest and payment information.
+
+Use server-side authorization for every privileged action.
+
+Never trust frontend-only permissions.
+
+==================================================
+PART 14 — ADMINISTRATOR AND STAFF MANAGEMENT
+==================================================
+
+Create a complete staff management system.
+
+Roles should include:
+
+- Super Admin
+- General Manager
+- Front Desk
+- Reservation Manager
+- Housekeeping
+- Maintenance
+- Restaurant Staff
+- Finance
+- Content Editor
+- Marketing
+
+Allow configurable role permissions.
+
+Support:
+
+- Staff accounts
+- Account activation/deactivation
+- Password reset
+- Session management
+- Activity logs
+- Permission management
+
+Use least-privilege access.
+
+First-run Super Admin claiming must be secure.
+
+Do not create a publicly accessible default admin password.
+
+==================================================
+PART 15 — ADMIN DASHBOARD
+==================================================
+
+Create a professional operational dashboard.
+
+Show real database information:
+
+- Today's arrivals
+- Today's departures
+- Current occupancy
+- Available rooms
+- Occupied rooms
+- Pending reservations
+- Pending payments
+- Revenue summary
+- Restaurant activity
+- Housekeeping status
+- Maintenance alerts
+- Recent bookings
+- Email delivery status
+- Upcoming events
+
+Provide useful filters and date ranges.
+
+All dashboard numbers must be calculated from actual records.
+
+Never use fabricated sample data in production.
+
+==================================================
+PART 16 — SEO, PERFORMANCE AND ACCESSIBILITY
+==================================================
+
+Implement:
+
+- Search-friendly URLs
+- XML sitemap
+- Robots.txt
+- Canonical URLs
+- Structured data where applicable
+- Hotel schema
+- Breadcrumbs
+- Meta titles
+- Meta descriptions
+- Open Graph
+- Image optimization
+- Lazy loading
+- Responsive images
+- Performance optimization
+- Accessible forms
+- Semantic HTML
+- Keyboard navigation
+- Color contrast
+- Mobile responsiveness
+
+Support multilingual SEO correctly.
+
+==================================================
+PART 17 — TESTING AND QUALITY ASSURANCE
+==================================================
+
+Run real tests against the existing application.
+
+### Build tests
+
+- TypeScript
+- Production build
+- Lint
+- Database migration
+- API startup
+
+### Booking tests
+
+- Availability
+- Reservation creation
+- Double-booking prevention
+- Concurrent booking
+- Idempotency
+- Cancellation
+- Modification
+- Pricing validation
+
+### HMS tests
+
+- Check-in
+- Check-out
+- Room assignment
+- Room transfer
+- Housekeeping
+- Maintenance
+- Restaurant order
+- Room-charge posting
+- Guest folio
+- Banquet booking
+- Reports
+
+### CMS tests
+
+- Drag-and-drop
+- Text editing
+- Image replacement
+- Page creation
+- Page deletion
+- Publishing
+- Draft
+- Version restoration
+- Responsive preview
+- Multilingual content
+- Permissions
+
+### Email tests
+
+- Admin reservation notification
+- Guest confirmation
+- Failure handling
+- Retry
+- Deduplication
+- Template rendering
+
+Use a test Resend environment or test credentials when available.
+
+### Security tests
+
+- Unauthorized admin access
+- Role permissions
+- Invalid uploads
+- Malicious input
+- API validation
+- Session security
+- SSRF protection
+
+### End-to-end tests
+
+Test complete user journeys from the public website to booking confirmation and internal hotel operations.
+
+Do not report a test as passed unless it was actually executed.
+
+Clearly separate:
+
+- Passed
+- Failed
+- Not tested
+- Blocked by external credentials
+- Awaiting owner confirmation
+
+==================================================
+PART 18 — OWNER CONFIGURATION AND APPROVAL CHECKLIST
+==================================================
+
+Create an Owner Review Checklist inside the admin portal.
+
+The following details must be confirmed by the hotel owner before being treated as final:
+
+- Room dimensions
+- Room occupancy
+- Current seasonal NPR rates
+- Extra-bed fees
+- Ashram Dormitory per-bed rates
+- VAT and service charge percentages
+- Breakfast rates
+- Promotional terms
+- Restaurant operating hours
+- Restaurant menu and prices
+- Cancellation policy
+- Check-in/check-out policy
+- Banquet capacity and rates
+- Boardroom capacity and rates
+- Verified hotel contact information
+- Official social media links
+- Missing hotel photographs
+- Resend sender email and API credentials
+
+Do not invent these values.
+
+Make them configurable through authorized admin modules.
+
+==================================================
+PART 19 — PRODUCTION DEPLOYMENT READINESS
+==================================================
+
+Prepare:
+
+- Production environment configuration
+- Database migration instructions
+- Database backup
+- Media storage
+- Domain configuration
+- HTTPS
+- Email DNS configuration
+- Security headers
+- Error monitoring
+- Logging
+- Health checks
+- Deployment instructions
+- Rollback instructions
+
+Document all required environment variables.
+
+Do not expose secrets.
+
+Do not claim production-ready deployment until the actual deployment environment has been tested.
+
+==================================================
+PART 20 — IMPLEMENTATION EXECUTION ORDER
+==================================================
+
+Execute development in the following order:
+
+PHASE 1:
+Project audit, architecture review and database integrity.
+
+PHASE 2:
+Complete public website, visual identity, header, footer and verified content.
+
+PHASE 3:
+Complete room pages, room database and visual booking experience.
+
+PHASE 4:
+Complete visual drag-and-drop CMS, rich-text editor, media manager, responsive editor, templates and publishing workflow.
+
+PHASE 5:
+Complete HMS/PMS operations.
+
+PHASE 6:
+Complete Resend email automation and notification management.
+
+PHASE 7:
+Complete API architecture and integration adapters.
+
+PHASE 8:
+Complete guest/staff PWA and QR services.
+
+PHASE 9:
+Security, performance, SEO and accessibility.
+
+PHASE 10:
+End-to-end QA, production preparation and owner review.
+
+IMPORTANT EXECUTION RULES:
+
+- Do not stop after planning.
+- Do not stop after the audit.
+- Do not stop after implementing frontend screens.
+- Do not stop after a successful build.
+- Do not replace missing functionality with mock data.
+- Do not create buttons that do nothing.
+- Do not claim integrations are active without real verification.
+- Do not overwrite existing working data.
+- Do not invent hotel information.
+- Do not silently skip difficult modules.
+- Continue implementing until the required functionality is complete.
+
+If context or execution limits prevent completion in one session, maintain a detailed implementation checklist and continue from the first unfinished task in the next session.
+
+At the end of each implementation session, report:
+1. Files changed
+2. Features completed
+3. Database changes
+4. Tests actually executed
+5. Test results
+6. Remaining work
+7. External credentials required
+8. Owner approvals required
+
+==================================================
+FINAL PRODUCT ACCEPTANCE CRITERIA
+==================================================
+
+The project will only be considered complete when all of the following are true:
+
+1. The public hotel website is premium, detailed and fully responsive.
+2. Genuine hotel photographs are correctly used and associated.
+3. All room categories have detailed pages.
+4. The booking engine displays actual room information, images, rates and availability.
+5. Guests can successfully create and manage reservations.
+6. Admin receives an email when a new reservation is created, once Resend is configured.
+7. Guests receive booking confirmation emails, once Resend is configured.
+8. The visual CMS supports real drag-and-drop editing.
+9. Text can be edited directly on the page.
+10. Images can be replaced using the media library.
+11. Pages can be created, edited, saved, previewed and published.
+12. Header and footer are visually editable.
+13. English, Nepali and Hindi work independently.
+14. The public website reflects published CMS changes.
+15. The complete HMS/PMS supports actual hotel operations.
+16. Restaurant, spa, banquet and room charges connect to guest folios.
+17. Reports use real database information.
+18. Staff roles and permissions are enforced server-side.
+19. APIs are documented and secured.
+20. Database records remain persistent and consistent.
+21. End-to-end tests pass for critical workflows.
+22. Production deployment requirements are documented.
+23. Missing credentials and owner approvals are clearly identified.
+
+FINAL INSTRUCTION:
+
+Build Hotel Ananda Pashupati into a complete, premium, independently manageable digital hospitality platform.
+
+The final product must combine:
+
+- A world-class hotel website
+- A true Elementor/Webflow-style visual CMS
+- A complete hotel booking engine
+- A complete operational HMS/PMS
+- Automated Resend email communication
+- Guest and staff digital services
+- API-first integration architecture
+- Secure database and administration
+- Real reporting and analytics
+
+I do not want a demo, a mockup, a dashboard-only system or another half-completed implementation.
+
+I want the actual working product.
+
+Inspect, implement, integrate, test and complete the existing project.
+
+Do not mark any feature complete until its real functionality has been verified.
